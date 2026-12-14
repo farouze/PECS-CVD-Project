@@ -1,5 +1,6 @@
-# PECS-CVD-Project
-# pyCFD 3.0 Lab Edition
+# PECS-CVD-Project: pyCFD 3.0 Lab Edition
+
+Code for the PECS / complementary-feature-domain (CFD) work on multimodal ECG, PPG and respiratory signals. The confirmatory analyses and manuscript for the drift-detection study are in [farouze/cfd](https://github.com/farouze/cfd).
 
 ## Complementary Feature Domain Discovery for Biomedical and Multimodal Learning
 
